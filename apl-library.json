@@ -3,7 +3,7 @@
  "package": "json2html",
  "version": "1.0.0",
  "title": "مكتبة json2html للغة APL",
- "description": "مكتبة json2html للغة APL. كلمات عربية للغة APL تلف حزمة json2html.",
+ "description": "عرض بيانات JSON كجداول HTML بأسماء عربية: العناوين والتحويل.",
  "entry": "json2html_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
